@@ -45,6 +45,14 @@ Microsoft Power BI Desktop, Power Query, DAX, KPI measures, interactive filterin
 
 Open the PDF to preview the five dashboard pages without installing Power BI. To interact with the report, download the PBIX file and open it in Power BI Desktop. If refreshing the model, update the dataset source path to the CSV in this repository.
 
+## 📊 Project Presentation
+
+A professional project presentation covering data cleaning,
+exploratory data analysis, player performance metrics,
+visualizations, key insights and conclusions.
+
+[📥 Download Project Presentation (PPT)](./Football%20Player%20Performance%20Analysis.pptx)
+
 ## Limitations
 
 The findings describe the supplied dataset, not platform-wide benchmarks. Reach is summed across posts and is not a count of distinct users. Differences are descriptive and do not establish causation.
